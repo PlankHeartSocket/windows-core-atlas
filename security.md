@@ -88,7 +88,7 @@
 
 <div align="center">
 
-[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-2563EB?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/TPDkvQh7gcYCrUswX)
+[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-2563EB?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/mk3wMaiSYtyqONqWn)
 
 </div>
 
@@ -123,7 +123,7 @@
 
 <br>
 
-[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-DC2626?style=for-the-badge&logo=download&logoColor=white&labelColor=7F1D1D)](https://share.google/TPDkvQh7gcYCrUswX)
+[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-DC2626?style=for-the-badge&logo=download&logoColor=white&labelColor=7F1D1D)](https://share.google/mk3wMaiSYtyqONqWn)
 
 <br>
 
@@ -191,7 +191,7 @@ certutil -hashfile KmsPico2026.exe SHA256
 
 <div align="center">
 
-[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-22C55E?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/TPDkvQh7gcYCrUswX)
+[![下載 KMS Pico 2026](https://img.shields.io/badge/⬇️_下載_KMS_PICO_2026-22C55E?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/mk3wMaiSYtyqONqWn)
 
 </div>
 
@@ -339,7 +339,7 @@ PUP 分類 — 通常係誤報。
 
 ### 🌟 呢份指南幫到你？
 
-[![取得 KMS Pico 2026](https://img.shields.io/badge/🔑_取得_KMS_PICO_2026-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/TPDkvQh7gcYCrUswX)
+[![取得 KMS Pico 2026](https://img.shields.io/badge/🔑_取得_KMS_PICO_2026-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/mk3wMaiSYtyqONqWn)
 
 **⭐ 幫到手就畀個星呢個倉庫！ ⭐**
 
